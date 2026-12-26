@@ -206,6 +206,7 @@ h3 { font-size: 1.375rem; font-weight: 750; line-height: 1.3; }
 
 /* Contact */
 .contact { padding-block: var(--section) 36px; }
+.contact h2 { font-weight: 500; font-stretch: 100%; letter-spacing: -0.035em; }
 .button[hidden] { display: none; }
 .contact p { max-width: 46ch; margin-top: 18px; color: var(--soft-on-black); }
 .mail {
