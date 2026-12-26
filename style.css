@@ -85,6 +85,7 @@ h1 {
   letter-spacing: -0.035em;
 }
 h1 span { display: block; }
+.intro h1 { font-weight: 500; font-stretch: 100%; letter-spacing: -0.045em; }
 .role { font-size: 1.25rem; font-weight: 700; line-height: 1.35; }
 .intro p + p { margin-top: 10px; color: var(--soft-on-black); }
 
@@ -205,20 +206,19 @@ h3 { font-size: 1.375rem; font-weight: 750; line-height: 1.3; }
 
 /* Contact */
 .contact { padding-block: var(--section) 36px; }
+.contact h2 { font-weight: 500; font-stretch: 100%; letter-spacing: -0.035em; }
 .button[hidden] { display: none; }
 .contact p { max-width: 46ch; margin-top: 18px; color: var(--soft-on-black); }
 .mail {
   display: inline-block;
-  margin-top: clamp(32px, 5vw, 56px);
-  font-size: clamp(1.45rem, 6.6vw, 5.6rem);
-  font-weight: 800;
-  font-stretch: 112%;
-  line-height: 1.1;
-  letter-spacing: -0.03em;
-  text-decoration-thickness: 0.06em;
-  text-underline-offset: 0.14em;
+  margin-top: 28px;
+  font-size: 1.375rem;
+  font-weight: 500;
+  line-height: 1.3;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.3em;
 }
-.mail:hover { text-decoration-thickness: 0.12em; }
+.mail:hover { text-decoration-thickness: 2px; }
 .foot { margin-top: var(--section); color: var(--soft-on-black); font-size: 0.9375rem; }
 
 .lost { min-height: 100vh; display: grid; align-content: center; }
